@@ -64,6 +64,10 @@ onMounted(() => {
     .addTo(map)
     .bindPopup(props.popupText)
     .openPopup()
+  //新增：添加上海标记点并绑定弹出窗
+  L.marker([31.2304, 121.4737])
+    .addTo(map)
+    .bindPopup('<b>上海</b><br>GIS全栈开发实验 - 功能分支修改')
 
   // 4. 触发就绪事件，将地图实例回传给父组件
   emit('map-ready', map)
@@ -91,4 +95,4 @@ defineExpose({
   box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
   z-index: 0;
 }
-</style>
+</style>
